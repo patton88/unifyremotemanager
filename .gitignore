@@ -1,0 +1,19 @@
+# 安装包不进仓库，走 Release 附件
+*.rar
+*.zip
+*.7z
+*.exe
+pkg/
+
+# 授权与密钥，任何情况下都不要提交
+license.dat
+res/license/
+*.key
+*.pem
+
+# 临时文件
+__pycache__/
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
