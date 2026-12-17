@@ -52,4 +52,4 @@ SHA256 ac1f6466424a9e5ab27fb8bb5930baecd09c0ceff72a96db19178d5f762bc4db
 
 - QQ 群：935846194
 - 邮箱：153248043@qq.com
-- 博客：<https://www.cnblogs.com/ybmj/>
+- Gitee 下载（使用说明与更新）：<https://gitee.com/patton88/unifyremotemanager>
