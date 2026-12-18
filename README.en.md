@@ -126,7 +126,7 @@ from such use.
 
 ## License scope
 
-**The software itself is closed-source commercial software.** The files inside the archive are governed by its end-user license agreement (EULA). Unauthorized redistribution, resale or commercial distribution is not permitted.
+**The software itself is closed-source shared software.** The files inside the archive are governed by its end-user license agreement (EULA). Unauthorized redistribution, resale or commercial distribution is not permitted.
 
 ---
 
